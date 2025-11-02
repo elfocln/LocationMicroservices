@@ -1,0 +1,15 @@
+D:\LocationMicroservices\Locations.APP\bin\Debug\net8.0\Locations.APP.deps.json
+D:\LocationMicroservices\Locations.APP\bin\Debug\net8.0\Locations.APP.dll
+D:\LocationMicroservices\Locations.APP\bin\Debug\net8.0\Locations.APP.pdb
+D:\LocationMicroservices\Locations.APP\bin\Debug\net8.0\CORE.dll
+D:\LocationMicroservices\Locations.APP\bin\Debug\net8.0\CORE.pdb
+D:\LocationMicroservices\Locations.APP\obj\Debug\net8.0\Locations.APP.csproj.AssemblyReference.cache
+D:\LocationMicroservices\Locations.APP\obj\Debug\net8.0\Locations.APP.GeneratedMSBuildEditorConfig.editorconfig
+D:\LocationMicroservices\Locations.APP\obj\Debug\net8.0\Locations.APP.AssemblyInfoInputs.cache
+D:\LocationMicroservices\Locations.APP\obj\Debug\net8.0\Locations.APP.AssemblyInfo.cs
+D:\LocationMicroservices\Locations.APP\obj\Debug\net8.0\Locations.APP.csproj.CoreCompileInputs.cache
+D:\LocationMicroservices\Locations.APP\obj\Debug\net8.0\Location.34AC5302.Up2Date
+D:\LocationMicroservices\Locations.APP\obj\Debug\net8.0\Locations.APP.dll
+D:\LocationMicroservices\Locations.APP\obj\Debug\net8.0\refint\Locations.APP.dll
+D:\LocationMicroservices\Locations.APP\obj\Debug\net8.0\Locations.APP.pdb
+D:\LocationMicroservices\Locations.APP\obj\Debug\net8.0\ref\Locations.APP.dll

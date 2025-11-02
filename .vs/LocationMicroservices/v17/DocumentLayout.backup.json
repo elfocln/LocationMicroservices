@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\LocationMicroservices\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{997BC658-1576-4655-8248-C31F9DC2B9FC}|Locations.APP\\Locations.APP.csproj|d:\\locationmicroservices\\locations.app\\features\\countries\\countryqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{997BC658-1576-4655-8248-C31F9DC2B9FC}|Locations.APP\\Locations.APP.csproj|solutionrelative:locations.app\\features\\countries\\countryqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B67E1E8-D576-9320-E1AD-A7C3C0D0882C}|Locations.API\\Locations.API.csproj|d:\\locationmicroservices\\locations.api\\controllers\\countriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B67E1E8-D576-9320-E1AD-A7C3C0D0882C}|Locations.API\\Locations.API.csproj|solutionrelative:locations.api\\controllers\\countriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{997BC658-1576-4655-8248-C31F9DC2B9FC}|Locations.APP\\Locations.APP.csproj|d:\\locationmicroservices\\locations.app\\domain\\locationsdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{997BC658-1576-4655-8248-C31F9DC2B9FC}|Locations.APP\\Locations.APP.csproj|solutionrelative:locations.app\\domain\\locationsdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C8AEE50-A900-40C3-B5FE-4CE14476ABCC}|CORE\\CORE.csproj|d:\\locationmicroservices\\core\\app\\services\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C8AEE50-A900-40C3-B5FE-4CE14476ABCC}|CORE\\CORE.csproj|solutionrelative:core\\app\\services\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C8AEE50-A900-40C3-B5FE-4CE14476ABCC}|CORE\\CORE.csproj|d:\\locationmicroservices\\core\\app\\domain\\files\\ifileentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C8AEE50-A900-40C3-B5FE-4CE14476ABCC}|CORE\\CORE.csproj|solutionrelative:core\\app\\domain\\files\\ifileentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C8AEE50-A900-40C3-B5FE-4CE14476ABCC}|CORE\\CORE.csproj|d:\\locationmicroservices\\core\\app\\domain\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C8AEE50-A900-40C3-B5FE-4CE14476ABCC}|CORE\\CORE.csproj|solutionrelative:core\\app\\domain\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B67E1E8-D576-9320-E1AD-A7C3C0D0882C}|Locations.API\\Locations.API.csproj|d:\\locationmicroservices\\locations.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B67E1E8-D576-9320-E1AD-A7C3C0D0882C}|Locations.API\\Locations.API.csproj|solutionrelative:locations.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{997BC658-1576-4655-8248-C31F9DC2B9FC}|Locations.APP\\Locations.APP.csproj|d:\\locationmicroservices\\locations.app\\migrations\\20251102144745_v2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{997BC658-1576-4655-8248-C31F9DC2B9FC}|Locations.APP\\Locations.APP.csproj|solutionrelative:locations.app\\migrations\\20251102144745_v2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B67E1E8-D576-9320-E1AD-A7C3C0D0882C}|Locations.API\\Locations.API.csproj|d:\\locationmicroservices\\locations.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0B67E1E8-D576-9320-E1AD-A7C3C0D0882C}|Locations.API\\Locations.API.csproj|solutionrelative:locations.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{997BC658-1576-4655-8248-C31F9DC2B9FC}|Locations.APP\\Locations.APP.csproj|d:\\locationmicroservices\\locations.app\\domain\\country.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{997BC658-1576-4655-8248-C31F9DC2B9FC}|Locations.APP\\Locations.APP.csproj|solutionrelative:locations.app\\domain\\country.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{997BC658-1576-4655-8248-C31F9DC2B9FC}|Locations.APP\\Locations.APP.csproj|d:\\locationmicroservices\\locations.app\\domain\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{997BC658-1576-4655-8248-C31F9DC2B9FC}|Locations.APP\\Locations.APP.csproj|solutionrelative:locations.app\\domain\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 178,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LocationsDb.cs",
+              "DocumentMoniker": "D:\\LocationMicroservices\\Locations.APP\\Domain\\LocationsDb.cs",
+              "RelativeDocumentMoniker": "Locations.APP\\Domain\\LocationsDb.cs",
+              "ToolTip": "D:\\LocationMicroservices\\Locations.APP\\Domain\\LocationsDb.cs",
+              "RelativeToolTip": "Locations.APP\\Domain\\LocationsDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T16:38:34.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IFileEntity.cs",
+              "DocumentMoniker": "D:\\LocationMicroservices\\CORE\\APP\\Domain\\Files\\IFileEntity.cs",
+              "RelativeDocumentMoniker": "CORE\\APP\\Domain\\Files\\IFileEntity.cs",
+              "ToolTip": "D:\\LocationMicroservices\\CORE\\APP\\Domain\\Files\\IFileEntity.cs",
+              "RelativeToolTip": "CORE\\APP\\Domain\\Files\\IFileEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T16:25:31.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "D:\\LocationMicroservices\\CORE\\APP\\Domain\\Entity.cs",
+              "RelativeDocumentMoniker": "CORE\\APP\\Domain\\Entity.cs",
+              "ToolTip": "D:\\LocationMicroservices\\CORE\\APP\\Domain\\Entity.cs",
+              "RelativeToolTip": "CORE\\APP\\Domain\\Entity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T16:24:32.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\LocationMicroservices\\Locations.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Locations.API\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\LocationMicroservices\\Locations.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Locations.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-02T14:57:52.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20251102144745_v2.cs",
+              "DocumentMoniker": "D:\\LocationMicroservices\\Locations.APP\\Migrations\\20251102144745_v2.cs",
+              "RelativeDocumentMoniker": "Locations.APP\\Migrations\\20251102144745_v2.cs",
+              "ToolTip": "D:\\LocationMicroservices\\Locations.APP\\Migrations\\20251102144745_v2.cs",
+              "RelativeToolTip": "Locations.APP\\Migrations\\20251102144745_v2.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T14:47:45.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CountryQueryHandler.cs",
+              "DocumentMoniker": "D:\\LocationMicroservices\\Locations.APP\\Features\\Countries\\CountryQueryHandler.cs",
+              "RelativeDocumentMoniker": "Locations.APP\\Features\\Countries\\CountryQueryHandler.cs",
+              "ToolTip": "D:\\LocationMicroservices\\Locations.APP\\Features\\Countries\\CountryQueryHandler.cs",
+              "RelativeToolTip": "Locations.APP\\Features\\Countries\\CountryQueryHandler.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAcwFwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T14:41:43.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CountriesController.cs",
+              "DocumentMoniker": "D:\\LocationMicroservices\\Locations.API\\Controllers\\CountriesController.cs",
+              "RelativeDocumentMoniker": "Locations.API\\Controllers\\CountriesController.cs",
+              "ToolTip": "D:\\LocationMicroservices\\Locations.API\\Controllers\\CountriesController.cs",
+              "RelativeToolTip": "Locations.API\\Controllers\\CountriesController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAowEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T14:39:42.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Country.cs",
+              "DocumentMoniker": "D:\\LocationMicroservices\\Locations.APP\\Domain\\Country.cs",
+              "RelativeDocumentMoniker": "Locations.APP\\Domain\\Country.cs",
+              "ToolTip": "D:\\LocationMicroservices\\Locations.APP\\Domain\\Country.cs",
+              "RelativeToolTip": "Locations.APP\\Domain\\Country.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T14:26:14.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "City.cs",
+              "DocumentMoniker": "D:\\LocationMicroservices\\Locations.APP\\Domain\\City.cs",
+              "RelativeDocumentMoniker": "Locations.APP\\Domain\\City.cs",
+              "ToolTip": "D:\\LocationMicroservices\\Locations.APP\\Domain\\City.cs",
+              "RelativeToolTip": "Locations.APP\\Domain\\City.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAjwA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T14:26:16.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Service.cs",
+              "DocumentMoniker": "D:\\LocationMicroservices\\CORE\\APP\\Services\\Service.cs",
+              "RelativeDocumentMoniker": "CORE\\APP\\Services\\Service.cs",
+              "ToolTip": "D:\\LocationMicroservices\\CORE\\APP\\Services\\Service.cs",
+              "RelativeToolTip": "CORE\\APP\\Services\\Service.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAIwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T14:13:15.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\LocationMicroservices\\Locations.API\\Program.cs",
+              "RelativeDocumentMoniker": "Locations.API\\Program.cs",
+              "ToolTip": "D:\\LocationMicroservices\\Locations.API\\Program.cs",
+              "RelativeToolTip": "Locations.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T12:30:19.572Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
